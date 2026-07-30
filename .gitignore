@@ -1,0 +1,8 @@
+# Sensitive API credentials and tokens
+client_secret.json
+token.json
+
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
